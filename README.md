@@ -44,18 +44,15 @@ Add JitPack to your `repositories` and import the Loomwork submodules:
 ```groovy
 repositories {
     mavenCentral()
-    maven { url = 'https://jitpack.io' }
+    maven { url = "https://modrinth.com" }
 }
 
 dependencies {
-    // Common module
-    compileOnly "com.github.SeaSerpant1040.loomwork:loomwork-common:1.0.0"
-
     // Fabric module
-    modImplementation "com.github.SeaSerpant1040.loomwork:loomwork-fabric:1.0.0"
+    modImplementation "maven.modrinth:loomwork:1.0.0+fabric"
 
     // NeoForge module
-    implementation "com.github.SeaSerpant1040.loomwork:loomwork-neoforge:1.0.0"
+    implementation "maven.modrinth:loomwork:1.0.0+neoforge"
 }
 ```
 
