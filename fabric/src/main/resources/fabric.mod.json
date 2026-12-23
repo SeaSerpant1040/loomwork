@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "loomwork",
+  "version": "1.0.0",
+  "name": "Loomwork",
+  "description": "~ Emily Gang ~\n\nA lightweight, zero-bloat cross-loader API engineered to bridge Fabric and NeoForge seamlessly.",
+  "authors": [
+    "SeaSerpantDev (Owner / Lead Developer)",
+    "Apocalypsing (Maintainer / DevOps)",
+    "Malina09 (Moderator)"
+  ],
+  "contributors": [
+    "Emily Gang",
+    "CoolVictor2002 (Admin)",
+    "Whaleboy_14 (QA / Tester)"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "icon": "assets/loomwork/icon.png",
+  "entrypoints": {
+    "main": [
+      "io.github.seaserpant1040.loomwork.fabric.LoomworkFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

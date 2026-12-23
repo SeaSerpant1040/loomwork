@@ -1,0 +1,24 @@
+plugins {
+    id 'fabric-loom' version '1.9.2'
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+    compileOnly project(':common')
+}
+
+tasks.named('compileJava', JavaCompile).configure {
+    source(project(':common').sourceSets.main.allSource)
+}
+
+tasks.named('sourcesJar', Jar).configure {
+    from(project(':common').sourceSets.main.allSource)
+}
+
+processResources {
+    from project(':common').sourceSets.main.resources
+}

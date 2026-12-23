@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "loomwork"
+version = "1.0.0"
+displayName = "Loomwork"
+logoFile = "assets/loomwork/icon.png"
+authors = "SeaSerpantDev, Apocalypsing, Malina09"
+credits = "Emily Gang • CoolVictor2002 (Admin) • Whaleboy_14 (QA / Tester)"
+description = '''
+~ Emily Gang ~
+
+A lightweight, zero-bloat cross-loader API engineered to bridge Fabric and NeoForge seamlessly.
+
+Creators:
+  • SeaSerpantDev (Owner / Lead Developer)
+  • Apocalypsing (Maintainer / DevOps)
+  • Malina09 (Moderator)
+
+--------------------
+Credits:
+  • CoolVictor2002 (Admin)
+  • Whaleboy_14 (QA / Tester)
+'''
+
+[[dependencies.loomwork]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.loomwork]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

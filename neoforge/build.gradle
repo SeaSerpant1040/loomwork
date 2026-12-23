@@ -1,0 +1,44 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.74'
+}
+
+neoForge {
+    version = project.neoforge_version
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+            sourceSet(project(':common').sourceSets.main)
+        }
+    }
+}
+
+dependencies {
+    compileOnly project(':common')
+}
+
+tasks.named('compileJava', JavaCompile).configure {
+    source(project(':common').sourceSets.main.allSource)
+}
+
+tasks.named('sourcesJar', Jar).configure {
+    from(project(':common').sourceSets.main.allSource)
+}
+
+processResources {
+    from project(':common').sourceSets.main.resources
+    destinationDir = file("${buildDir}/classes/java/main")
+}
+
+tasks.named('jar', Jar).configure {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
